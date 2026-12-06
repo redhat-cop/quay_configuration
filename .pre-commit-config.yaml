@@ -23,7 +23,7 @@ repos:
   #       types:
   #         - yaml
   - repo: https://github.com/psf/black
-    rev: 26.10.1
+    rev: 26.12.0
     hooks:
       - id: black
         name: black
